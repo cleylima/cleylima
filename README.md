@@ -1,41 +1,29 @@
-## <h2 align="left">Hi 👋! My name is Cleyson Lima</h2>
+# Olá, eu sou Cleyson Lima 👋
 
-  💻- Estudando para ser Desenvolverdor Fullstack
-  
-  💡 - Tecnologias: Python > JavasScript > HTML > CSS
-  
-  📚- Graduando em Gestão da Tecnologia da Informação
-  
-  
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=cleylima&hide_title=false&hide_rank=false&show_icons=true&include_all_commits=true&count_private=true&disable_animations=false&theme=dracula&locale=en&hide_border=false" height="150" alt="stats graph"  />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=cleylima&locale=en&hide_title=false&layout=compact&card_width=320&langs_count=5&theme=dracula&hide_border=false" height="150" alt="languages graph"  />
-</div>
+**Desenvolvedor FullStack | Gestão de TI**
+📍 João Pessoa - PB
 
+Construo sistemas web empresariais com **Python e Django**, com foco em automação de processos, controle operacional e uso de dados para apoiar decisões.
 
-<div style="display: inline_block"><br>
-  <img align="center" alt="CleysonPython" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg">
-  <img align="center" alt="CleysonJS" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-plain.svg">
-  <img align="center" alt="CleysonJS" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg">
-  <img align="center" alt="CleysonJS" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg">
- 
-</div>
-<hr>
-<div> 
-  <a href="https://www.instagram.com/hy.cleyson?igsh=eHVjeHEzcmczMHd1" target="_blank"><img src="https://img.shields.io/badge/-Instagram-%23E4405F?style=for-the-badge&logo=instagram&logoColor=white" target="_blank"></a>
-  <a href = "mailto:cleyson.lima.pb@gmail.com"><img src="https://img.shields.io/badge/-Gmail-%23333?style=for-the-badge&logo=gmail&logoColor=white" target="_blank"></a>
-  <a href="https://www.linkedin.com/in/cleyson-l-6a0383105?" target="_blank"><img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank"></a> 
+Minha formação em Gestão da Tecnologia da Informação pela Uninassau se conecta diretamente com o que desenvolvo: sistemas para organizar rotinas, controlar informações e dar visibilidade à operação.
 
-</div>
+## 🚀 Projetos em destaque
 
-###
+- **[NEXORA](https://github.com/cleylima/NEXORA)** — Sistema de gestão com cadastros, usuários, auditoria e controle de horas extras, desenvolvido em Django.
+- **[controle-epi](https://github.com/cleylima/controle-epi)** — Sistema de controle de EPIs com funcionários, estoque, entregas, terminal e biometria, com Docker.
+- **[Inventory-Dashboard](https://github.com/cleylima/Inventory-Dashboard)** — API e dashboard para gestão de inventário com Python, HTML, CSS e JavaScript.
+- **[Comparador-de-Precos](https://github.com/cleylima/Comparador-de-Precos)** — Site comparador de preços desenvolvido em JavaScript.
 
-<br clear="both">
+Atualmente também desenvolvo uma plataforma de inteligência empresarial voltada a indicadores, monitoramento operacional e suporte à tomada de decisões.
 
-<img src="https://raw.githubusercontent.com/cleylima/cleylima/output/snake.svg" alt="Snake animation" />
+## 🛠️ Tecnologias
 
-###
+Python · Django · PostgreSQL · Docker · JavaScript · HTML · CSS · Git
 
-<div align="center">
-  <img src="https://profile-counter.glitch.me/cleylima/count.svg?"  />
-</div>
+Também tenho interesse em infraestrutura, suporte técnico e análise de dados.
+
+## 📫 Contato
+
+[![LinkedIn](https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/cleyson-l-6a0383105)
+[![Instagram](https://img.shields.io/badge/-Instagram-%23E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/cley_lma)
+[![Gmail](https://img.shields.io/badge/-Gmail-%23333?style=for-the-badge&logo=gmail&logoColor=white)](mailto:cleyson.lima.pb@gmail.com)
